@@ -18,7 +18,7 @@
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=muhammadmansoorofficial&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-## ⚡ whoami
+⚡who am i
 
 ```typescript
 const muhammadmansoorofficial: Developer = {
